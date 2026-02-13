@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Quieres ser mi San Valentín?</title>
+
+<style>
+    body {
+        background-color: #ffe6f0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    h1 {
+        color: #d63384;
+        font-size: 40px;
+    }
+
+    .botones {
+        margin-top: 40px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 20px;
+        margin: 10px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    #si {
+        background-color: #ff4d6d;
+        color: white;
+    }
+
+    #no {
+        background-color: #6c757d;
+        color: white;
+    }
+
+    #mensaje {
+        margin-top: 40px;
+        font-size: 24px;
+        color: #c9184a;
+        display: none;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>¿Quieres ser mi San Valentín? 💖</h1>
+
+<div class="botones">
+    <button id="si">SI</button>
+    <button id="no">NO</button>
+</div>
+
+<div id="mensaje">
+    💌 ¡Invitación aceptada! 💌 <br><br>
+    📅 Fecha: 14 de febrero <br>
+    📍 Lugar: Parque La Carolina <br>
+    ⏰ Hora: 10H00
+</div>
+
+<script>
+    let botonSi = document.getElementById("si");
+    let botonNo = document.getElementById("no");
+    let mensaje = document.getElementById("mensaje");
+
+    let tamaño = 1;
+
+    botonNo.addEventListener("click", function() {
+        tamaño += 0.2;
+        botonSi.style.transform = "scale(" + tamaño + ")";
+    });
+
+    botonSi.addEventListener("click", function() {
+        mensaje.style.display = "block";
+    });
+</script>
+
+</body>
+</html>
